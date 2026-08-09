@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance System",
+  "description": "Comprehensive RFID attendance management system with real-time tracking, student directory, reporting analytics, device management, and system configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
